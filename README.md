@@ -410,9 +410,8 @@ CMD ["python", "app.py"]
 
 This project is licensed under the MIT License.
 
-## 👨‍💻 Author
-
-Developed with ❤️ for smart transportation
+## Contributors
+- Team project developed collaboratively
 
 ---
 
